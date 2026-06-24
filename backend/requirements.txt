@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pyjwt
+pydantic
+pydantic-settings
+pytest
+httpx

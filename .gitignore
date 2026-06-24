@@ -1,0 +1,5 @@
+venv_docx/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
